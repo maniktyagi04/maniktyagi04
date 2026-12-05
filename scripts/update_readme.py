@@ -24,7 +24,8 @@ MAX_ROWS = 15
 
 # Repos whose merged PRs should never be auto-appended to the contributions table.
 EXCLUDE_REPOS = {
-    # "owner/repo",
+    "lomesh2312/Intelligent-Property-Price-Prediction",
+    "lomesh2312/Library_Lite",
 }
 
 

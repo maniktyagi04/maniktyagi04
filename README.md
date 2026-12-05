@@ -36,10 +36,7 @@
 | [**conda/rattler**](https://github.com/conda/rattler) | `fix: logic bug in collect_env_vars causing spurious warnings` | [PR #2254](https://github.com/conda/rattler/pull/2254) |
 | [**sktime/skpro**](https://github.com/sktime/skpro) | `[DOC] Add missing LogNormal distribution to API reference` | [PR #992](https://github.com/sktime/skpro/pull/992) |
 | [**vuejs/pinia**](https://github.com/vuejs/pinia) | `refactor: use strict equal` | [PR #3079](https://github.com/vuejs/pinia/pull/3079) |
-| [**Intelligent-Property-Price-Prediction**](https://github.com/lomesh2312/Intelligent-Property-Price-Prediction) | `Updated Frontend and requirements.txt` | [PR #1](https://github.com/lomesh2312/Intelligent-Property-Price-Prediction/pull/1) |
 | [**shap**](https://github.com/shap/shap) | `fix: return value from is_color_map() in plots/_beeswarm.py` | [PR #4421](https://github.com/shap/shap/pull/4421) |
-| [**Library_Lite**](https://github.com/lomesh2312/Library_Lite) | `CodeCorrection` | [PR #13](https://github.com/lomesh2312/Library_Lite/pull/13) |
-| [**Library_Lite**](https://github.com/lomesh2312/Library_Lite) | `codeCheckAgain` | [PR #12](https://github.com/lomesh2312/Library_Lite/pull/12) |
 <!--END_SECTION:contributions-->
 
 <sub>Rows above are curated by hand; newly merged PRs are appended below them automatically.</sub>
@@ -87,6 +84,7 @@
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
   <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
   <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion">
   <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux">
@@ -120,6 +118,7 @@
 <p align="center">
   <b>DevOps, Cloud &amp; Tools</b><br>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
