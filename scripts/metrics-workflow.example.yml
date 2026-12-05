@@ -15,7 +15,7 @@ jobs:
           # Create a PAT (classic) with read:user and repo scopes, save as secret METRICS_TOKEN
           token: ${{ secrets.METRICS_TOKEN }}
           filename: github-metrics.svg
-          user: LondheShubham153
+          user: maniktyagi04
           base: header, activity, community, repositories, metadata
           config_timezone: Asia/Kolkata
           config_order: base.header, isocalendar, languages, achievements, habits, notable
