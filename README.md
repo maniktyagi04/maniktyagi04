@@ -136,17 +136,17 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maniktyagi04/maniktyagi04/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maniktyagi04/maniktyagi04/output/github-contribution-grid-snake.svg">
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/maniktyagi04/maniktyagi04/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maniktyagi04/maniktyagi04/output/github-contribution-grid-snake-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maniktyagi04/maniktyagi04/output/github-contribution-grid-snake.svg?v=2">
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/maniktyagi04/maniktyagi04/output/github-contribution-grid-snake-dark.svg?v=2">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=maniktyagi04&theme=react-dark&hide_border=true&area=true">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=maniktyagi04&theme=github&hide_border=true&area=true">
-    <img alt="GitHub contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=maniktyagi04&theme=github&hide_border=true&area=true">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=maniktyagi04&theme=github_dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=maniktyagi04&theme=default">
+    <img alt="GitHub contribution history" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=maniktyagi04&theme=github_dark">
   </picture>
 </p>
 
